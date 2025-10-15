@@ -1,0 +1,13 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 350,
+  "height": 200,
+  "data": {"url": "https://raw.githubusercontent.com/Aste0071/FIT3175Assigment2/refs/heads/main/Hosuing%20prices%20clean%20data.csv"},
+  "mark": "line",
+  "encoding": {
+    "x": {"field": "Year", "type": "temporal"},
+    "y": {"field": "Median Price (1,000$)", "type": "quantitative"},
+    "color": {"field": "Region", "type": "nominal"}
+  }
+}
+

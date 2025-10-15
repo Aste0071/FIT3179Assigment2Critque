@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible"content="IE=edge"></metahttp-equiv>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@5.20.2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.1.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.17.0"></script>
+    <script src="vega_lite_vis.js"></script>
+
+
+    <style>
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 540px 1fr;
+            gap: 0px;
+            align-items: center;
+        }
+
+    h1 {text-align: center;}
+    h2 {text-align: center;}
+
+    body {
+            width: 1080px;}
+    </style>
+
+    <title>Victoria's Rural Urban divide</title>
+
+
+</head>
+
+    <h1 style="font-size: 50px;">Victoria's Rural Urban divide </h1>
+    <div class="grid-layout">
+        
+        <div id="map"></div>
+        <p style="font-size: 18px;"> Social-economic status play a major role in how people and communities 
+            develop as it can effect education, health, housing and much more. 
+            There are many different ways to measure social-economic status but the 
+            definition used by the Australian Bureau of Statistics (ABS) is dependent on 
+            factors such as the size, wealth, and number of people in a household 
+            along with the employment, and education of those in the household and 
+            if any dependents in the house have antiquate support from within the household.
+            By taking these factors, it is possible to determine a score of a given region 
+            such as Local Government Areas (LGAs) such as council or shire areas. 
+            The figure to the left shows the score of every LGA in Victoria taking to 
+            account both social-economic advantages and disadvantages.
+        </p>
+    </div>
+
+    
+    <div class="grid-layout">
+        <div id="scatter"></div>
+        <p style="font-size: 18px;"> One of the trends in the social-economic score is that rural and regional communities generally have a lower score compared to more suburban or urban ones. This can be seen with the plot to the left where councils, which are generally city based, typically have higher social-economic scores and population densities compared to rural and regional shires and councils. The reasons for this are varied but typically are due to the lower population densities and distance from Melbourne limiting the opportunities in these communities.
+        </p>
+    </div>
+
+    <div class="grid-layout">
+        <div id="hos"></div>
+        <p style="font-size: 18px;"> One example of these differences is in healthcare accessibility. On the top to the left each dot represents one hospital in Victoria and clearly shows the massive difference between Melbourne and regional areas. While regional communities do not necessarily need the same hospital density as Melbourne, this leads to a much greater distance and as such time many in rural communities need to travel in a healthcare emergency. This can lead to later treatment and as such worse outcomes. This problem can become worse if more specialised treatment is required, as regional hospital are less likely to have specialised equipment and. This accessibility difference isn’t just in hospitals but also in university and TAFE campuses and many other services which limits the opportunities in rural communities.
+        </p>
+    </div>
+    
+    <h2 style="font-size: 35px;">Causes</h2>
+
+    <div class="grid-layout">
+        <div id="house"></div>
+        <p style="font-size: 18px;"> Another factor is housing prices. This is because housing outside of Melbourne has consistently been at much lower prices compared to those inside Melbourne. While alone this is not necessarily a problem, this can push poorer families along with those who have health conditions to live in more rural and regional areas to afford to live. As many of these people have little to no free spending money, they are less likely to buy unnecessary goods and services from the local community. This can lead to fewer job opportunities compared to richer communities keeping the social-economic score in the community low.  
+        </p>
+    </div>
+
+    
+
+    <h2 style="font-size: 35px;">Consqeuences</h2>
+
+    <div class="grid-layout">
+        <div id="indeg"></div>
+        <p style="font-size: 18px;"> One of the consequences of this divide is that it contributes to the gap between indigenous and non-indigenous Victorians. As colonialism left many indigenous communities in rural and regional the difference in health, education and economic opportunities. INSERT MORE WORDS HERE AND PROPER 
+        </p>
+    </div>
+
+
+    
+
+
+</body>
+
+
+</html>

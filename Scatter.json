@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 350,
+  "height": 200,
+  "description": "A scatterplot showing body mass and flipper lengths of penguins.",
+  "data": {
+    "url": "https://raw.githubusercontent.com/Aste0071/FIT3175Assigment2/refs/heads/main/VIC%20Local%20Gov%20Area%20SEIFA%202021.csv"
+  },
+  "title": "Social-economic score for Victorian government areas",
+  
+  "mark": {"type": "point", "tooltip": true},
+  "encoding": {
+    "x": {"field": "Score", "type": "quantitative","scale": {"zero": false}},
+    "y": {"field": "Population Density (persons/km2)", "type": "quantitative"},
+    "color":{"field": "Type of area", "type": "nominal"}
+  }
+}

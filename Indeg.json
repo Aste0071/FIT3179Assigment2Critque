@@ -1,0 +1,13 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 350,
+  "height": 200,
+  "data": {"url": "https://raw.githubusercontent.com/Aste0071/FIT3175Assigment2/refs/heads/main/Aboriginal%20data%20clean.csv"},
+  "mark": "bar",
+  "encoding": {
+    "x": {"field": "Measure"},
+    "y": {"field": "Percent of population", "type": "quantitative"},
+    "xOffset": {"field": "Indigenous Status"},
+    "color": {"field": "Indigenous Status"}
+  }
+}

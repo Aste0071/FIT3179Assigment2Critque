@@ -1,0 +1,50 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 450,
+  "height": 200,
+  "layer": [
+    {
+      "data": {
+    "url": "https://raw.githubusercontent.com/Aste0071/FIT3175Assigment2/65e64ac1d41710b4922561e66a8b384cf44a8db1/LGA_2021_AUST_GDA2020.topojson",
+
+    "format": {
+      "type": "topojson",
+      "feature": "LGA_2021_AUST_GDA2020"
+    }
+  },
+
+      "projection": {
+        "type": "mercator"
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "lightgray",
+        "stroke": "white"
+      }
+    },
+
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/Aste0071/FIT3175Assigment2/refs/heads/main/Hospital_Locations.csv"
+      },
+      "projection": {
+        "type": "mercator"
+      },
+
+
+      "mark": { "type": "circle", "tooltip": true },
+      "encoding": {
+        "longitude": {
+          "field": "X",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "Y",
+          "type": "quantitative"
+        },
+        "size": {"value" :10},
+        "color": {"value": "steelblue"}
+      }
+    }
+  ]
+}
